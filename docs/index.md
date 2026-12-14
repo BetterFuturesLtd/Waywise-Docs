@@ -1,11 +1,10 @@
 # What can I do with the Waywise Platform?
 
-Turn source documents into structured workbooks, check the results and take completed
-work through review. Start with the outcome you need, then follow a how-to guide.
+Automate documentation-intensive engineering work with governed, reusable workflows that humans and AI can run like code across teams and projects.
 
 ## Choose your task
 
-### Prepare a report or assessment
+### Prepare a Workbook
 
 Use a published Method to create your own workbook with a predefined structure, inputs
 and rules. [How to run a Method](guides/run-a-method.md).

@@ -18,6 +18,8 @@ theme:
 
 theme:
   name: material
+  features:
+    - content.action.edit
   custom_dir: theme
   font: false
   logo: assets/brand/logo.png

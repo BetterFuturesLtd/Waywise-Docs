@@ -1,0 +1,24 @@
+site_name: Waywise Product Documentation
+site_url: https://betterfuturesltd.github.io/waywise-docs/
+
+# Enables the "Edit this page" button via GitHub PRs
+repo_url: https://https://github.com/BetterFuturesLtd/Waywise-Docs
+repo_name: BetterFuturesLtd/Waywise-Docs
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - content.action.edit      # Shows the "Edit this page" pencil icon
+    - navigation.tabs          # Top-level tabs for Docs vs. Release Notes
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+
+nav:
+  - Documentation:
+      - Home: index.md
+      - Getting Started: getting-started.md
+  - Release Notes:
+      - Overview: release-notes/index.md
+      - v1.2 (December 2026): release-notes/2026-12-v1.2.md

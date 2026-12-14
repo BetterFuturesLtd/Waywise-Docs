@@ -2,7 +2,7 @@ site_name: Waywise Product Documentation
 site_url: https://betterfuturesltd.github.io/Waywise-docs/
 
 # Enables the "Edit this page" button via GitHub PRs
-repo_url: https://https://github.com/BetterFuturesLtd/Waywise-Docs
+repo_url: https://github.com/BetterFuturesLtd/Waywise-Docs
 repo_name: BetterFuturesltd/Waywise-docs
 edit_uri: edit/main/docs/
 

@@ -1,4 +1,5 @@
 site_name: Waywise Product Documentation
+site_description: Practical guides to creating, completing and reviewing workbooks with the Waywise Platform.
 site_url: https://betterfuturesltd.github.io/Waywise-docs/
 
 # Enables the "Edit this page" button via GitHub PRs
@@ -15,10 +16,42 @@ theme:
     - search.suggest
     - search.highlight
 
+theme:
+  name: material
+  custom_dir: theme
+  font: false
+  logo: assets/brand/logo.png
+  favicon: assets/brand/favicon.png
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+
+extra_css:
+  - assets/stylesheets/waywise.css
+
+validation:
+  links:
+    anchors: warn
+
 nav:
-  - Documentation:
-      - Home: index.md
-      - Getting Started: getting-started.md
-  - Release Notes:
-      - Overview: release-notes/index.md
-      - v1.2 (December 2026): release-notes/2026-12-v1.2.md
+  - What can I do?: index.md
+  - How-to guides:
+      - Create a workbook: guides/create-a-workbook.md
+      - Run a Method: guides/run-a-method.md
+      - Import table data: guides/import-table-data.md
+      - Check and validate content: guides/check-and-validate.md
+      - Review and approve a workbook: guides/review-and-approve.md
+      - Create a reusable Method: guides/create-a-method.md
+      - Export a workbook: guides/export-a-workbook.md
+  - Release notes: release-notes.md

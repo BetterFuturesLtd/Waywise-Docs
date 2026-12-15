@@ -66,4 +66,4 @@ Do not upload confidential material unless your organisation permits its use her
 
 ## What's new?
 
-[Release notes](release-notes.md) are coming soon.
+Check [release notes](release-notes.md) for up to date information on changes

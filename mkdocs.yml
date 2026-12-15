@@ -1,6 +1,6 @@
-site_name: Waywise Product Documentation
+site_name: Waywise Docs
 site_description: Practical guides to creating, completing and reviewing workbooks with the Waywise Platform.
-site_url: https://betterfuturesltd.github.io/Waywise-docs/
+site_url: https://docs.waywise.ai/
 
 # Enables the "Edit this page" button via GitHub PRs
 repo_url: https://github.com/BetterFuturesLtd/Waywise-Docs
